@@ -1,0 +1,26 @@
+Exercícios com vetores
+
+Outra forma de resolver o exercicio Tres
+
+import java.util.Scanner;
+
+public class ExercicioTres {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Digite o seu nome: ");
+        String nomeUsuario = scanner.nextLine();
+        char[] letrasInvertidas = new char[nomeUsuario.length()];
+
+        inverteNome(nomeUsuario, letrasInvertidas);
+
+    }
+
+    private static void inverteNome(String nomeUsuario, char[] letrasInvertidas) {
+        for (int i = 0; i < nomeUsuario.length(); i++) {
+            letrasInvertidas[i] = nomeUsuario.charAt(nomeUsuario.length() -1 -i);
+        }
+        String nomeInvertido = new String(letrasInvertidas);
+        System.out.println("Seu nome invertio é " + nomeInvertido.toUpperCase());
+    }
+}
